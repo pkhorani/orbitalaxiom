@@ -1,4 +1,12 @@
-![Orbital Axiom](https://github.com/pkhorani/orbitalaxiom/blob/pkhorani-repo-setup/assets/logos/logo-light.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="assets/logos/logo-dark.svg">
+    <img src="assets/logos/logo-light.svg"
+         alt="Orbital Axiom"
+         width="180">
+  </picture>
+</p>
 
 **Orbital Axiom** is a free and open-source framework for the
 formalization and computational validation of astrodynamics research.
