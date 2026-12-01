@@ -12,9 +12,10 @@ Orbital Axiom is an early-stage open-source project for formalizing astrodynamic
 
 ## Phase 0 — Project infrastructure
 
-- [ ] Pin Lean and Mathlib, document setup, and run `lake build` in CI.
-- [ ] Document contributor workflow, licensing, and where to put definitions, proofs, source notes, and benchmark cases.
-- [ ] Add a small benchmark runner and one documented command to reproduce the first case. Give each case a stable ID and keep its inputs under version control.
+- [x] Pin Lean and Mathlib, commit the dependency manifest, and document [local setup](CONTRIBUTING.md#local-checks).
+- [ ] Confirm a passing GitHub Actions run on `phase-0-setup` with import coverage, Mathlib cache retrieval, and `lake build`. See the [first-run checklist](CONTRIBUTING.md#first-github-actions-run).
+- [x] Document contributor workflow, licensing, and where to put definitions, proofs, source notes, and benchmark cases. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- [x] Add a small benchmark runner and one documented command to reproduce the first case. See [circular_orbit](benchmarks/cases/circular_orbit.json) and the [runner](benchmarks/run.py).
 
 ## Phase 1 — Mathematical foundations
 

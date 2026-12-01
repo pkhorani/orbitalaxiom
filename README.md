@@ -8,6 +8,8 @@
   </picture>
 </p>
 
+[![Orbital Axiom CI on main](https://github.com/pkhorani/orbitalaxiom/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pkhorani/orbitalaxiom/actions/workflows/ci.yml)
+
 **Orbital Axiom** is a free and open-source framework for the
 formalization and computational validation of astrodynamics research.
 
@@ -80,6 +82,12 @@ recognizes these as distinct verification challenges.
 
 ## Project Status
 
+Lean CI checks that every Orbital Axiom library module is included and builds
+with the pinned dependencies. The build rejects incomplete proofs. Reviewers
+check theorem assumptions and axiom dependencies separately. See the
+[verification policy](CONTRIBUTING.md#verification-policy) for how to
+reproduce the checks.
+
 Orbital Axiom is currently in its early stages of development,
 but the current focus is on establishing the mathematical foundations
 necessary for the formalization of classical astrodynamics.
@@ -90,6 +98,9 @@ Contributions from individuals interested in mathematics, physics,
 computer science, aerospace engineering, and formal verification
 are very welcome as this framework develops. I'm learning as this 
 goes and hopefully so will you!
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the local build, contribution
+workflow, and the first runnable benchmark.
 
 ## License
 

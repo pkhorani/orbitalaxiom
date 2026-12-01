@@ -1,0 +1,10 @@
+{
+  "id": "circular_orbit",
+  "units": "nondimensional",
+  "frame": "Planar inertial frame centered on the primary. Initial position is (radius, 0) and initial velocity is (0, sqrt(mu / radius)).",
+  "mu": 1.0,
+  "radius": 1.0,
+  "steps_per_period": 512,
+  "position_atol": 1e-7,
+  "velocity_atol": 1e-7
+}

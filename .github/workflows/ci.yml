@@ -1,0 +1,42 @@
+name: Orbital Axiom CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lean-build:
+    name: Lean Build and Verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check dependency pins are tracked
+        run: git ls-files --error-unmatch lean-toolchain lake-manifest.json
+
+      - name: Build Lean project
+        uses: leanprover/lean-action@v1
+        env:
+          MATHLIB_CACHE_GET_URL: ""
+        with:
+          build: true
+          test: false
+          lint: false
+          use-mathlib-cache: true
+
+      - name: Check Lean import coverage
+        run: lake exe mk_all --check --lib OrbitalAxiom
+
+      - name: Check dependency pins stayed unchanged
+        run: git diff --exit-code -- lean-toolchain lake-manifest.json
